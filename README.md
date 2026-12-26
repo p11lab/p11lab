@@ -38,6 +38,17 @@ demonstrations.
 See the [integration validation status](docs/integration-validation-status.md)
 for dated evidence, historical review proposals, runtime limits, and remaining work.
 
+## Standards
+
+P11Lab prepares environments for PKCS #11 providers and consumers.
+A catalogue entry identifies a candidate. A result applies to the specific
+provider build, configuration, client and test selection used in the run.
+
+OASIS Open approved
+[PKCS #11 Specification Version 3.2](https://docs.oasis-open.org/pkcs11/pkcs11-spec/v3.2/os/pkcs11-spec-v3.2-os.html) and
+[PKCS #11 Profiles Version 3.2](https://docs.oasis-open.org/pkcs11/pkcs11-profiles/v3.2/os/pkcs11-profiles-v3.2-os.html)
+on 3 June 2026.
+
 ## License
 
 Unless stated otherwise, P11Lab-authored code, build recipes, configuration, and
